@@ -54,9 +54,6 @@
         if (heldKeys["d"]) dx++;
         player.x += dx;
         player.y += dy;
-        if(player.collides(new Vector2(-1, player.y))) player.x = 0;
-        if(player.collides(new Vector2(player.x, -1))) player.y = 0;
-        if(player.collides(new Vector2(canvas.width, player.y))) player.x = canvas.width - player.model.width;
-        if(player.collides(new Vector2(player.x, canvas.height))) player.y = canvas.height - player.model.height;
+        player.preventBorder(scene);
     });
 ```
