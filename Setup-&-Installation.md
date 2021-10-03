@@ -7,10 +7,10 @@
 
 ## Injecting into Node.JS
 
-- Put script.js to your directory!
+- Install [`2d-canvas-game`](https://www.npmjs.com/package/2d-canvas-game) as dependency first!
 
 ```js
-const {Vector2, ImageModel, SquareModel, TextModel, EntityData, Entity, Scene} = require("./script");
+const {Vector2, ImageModel, SquareModel, TextModel, EntityData, Entity, Scene} = require("2d-canvas-game");
 ```
 
 *****
