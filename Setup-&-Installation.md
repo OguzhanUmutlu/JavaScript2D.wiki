@@ -10,7 +10,7 @@
 - Install [`2d-canvas-game`](https://www.npmjs.com/package/2d-canvas-game) as dependency first!
 
 ```js
-const {Vector2, ImageModel, SquareModel, TextModel, EntityData, Entity, Scene} = require("canvas-game-engine");
+const {Vector2, ImageModel, SquareModel, TextModel, EntityData, Entity, Scene} = require("canvas-game-2d");
 ```
 
 *****
