@@ -1,4 +1,4 @@
-## Simply inject game engine to html:
+## Injecting into HTML
 ```html
 <script src="https://raw.githubusercontent.com/OguzhanUmutlu/JavaScript2D/main/script.js"></script>
 ```
