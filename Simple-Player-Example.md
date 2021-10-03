@@ -1,7 +1,7 @@
-# Simple Player Example
+## Creating player
 
 ```js
-    const entity = new Entity(
+    const player = new Entity(
         new EntityData()
             .setX(0) // spawn position of player
             .setY(0)
@@ -12,7 +12,7 @@
 ## Registering player to scene
 
 ```js
-    scene.addEntity(entity);
+    scene.addEntity(player);
 ```
 
 ## Storing keys they are held
@@ -37,8 +37,8 @@
         if (heldKeys["a"]) dx--;
         if (heldKeys["s"]) dy++;
         if (heldKeys["d"]) dx++;
-        entity.x += dx;
-        entity.y += dy; // simply change player's position
+        player.x += dx;
+        player.y += dy; // simply change player's position
     });
 ```
 
@@ -52,11 +52,11 @@
         if (heldKeys["a"]) dx--;
         if (heldKeys["s"]) dy++;
         if (heldKeys["d"]) dx++;
-        entity.x += dx;
-        entity.y += dy;
-        if(entity.collides(new Vector2(-1, entity.y))) entity.x = 0;
-        if(entity.collides(new Vector2(entity.x, -1))) entity.y = 0;
-        if(entity.collides(new Vector2(canvas.width, entity.y))) entity.x = canvas.width - entity.model.width;
-        if(entity.collides(new Vector2(entity.x, canvas.height))) entity.y = canvas.height - entity.model.height;
+        player.x += dx;
+        player.y += dy;
+        if(player.collides(new Vector2(-1, player.y))) player.x = 0;
+        if(player.collides(new Vector2(player.x, -1))) player.y = 0;
+        if(player.collides(new Vector2(canvas.width, player.y))) player.x = canvas.width - player.model.width;
+        if(player.collides(new Vector2(player.x, canvas.height))) player.y = canvas.height - player.model.height;
     });
 ```
