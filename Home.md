@@ -1,1 +1,18 @@
 Welcome to the JavaScript2D wiki!
+
+- [Home](https://github.com/OguzhanUmutlu/JavaScript2D/wiki)
+- [Setup & Installation](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Setup-&-Installation)
+  - [Injecting into HTML](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Setup-&-Installation#injecting-into-html)
+- [Creating scene](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Creating-scene)
+  - [Creating canvas tag](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Creating-scene#creating-canvas-tag)
+  - [Creating scene](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Creating-scene#creating-scene)
+- [Simple Player Example](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Simple-Player-Example)
+  - [Creating player](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Simple-Player-Example#creating-player)
+  - [Registering player to scene](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Simple-Player-Example#registering-player-to-scene)
+  - [Storing keys they are held](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Simple-Player-Example#storing-keys-they-are-held)
+  - [Moving player](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Simple-Player-Example#moving-player)
+  - [To prevent going outside from canvas](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Simple-Player-Example#to-prevent-going-outside-from-canvas)
+- [Adding texts](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Adding-texts)
+  - [Creating text](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Adding-texts#creating-text)
+  - [Adding text as entity](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Adding-texts#adding-text-as-entity)
+  - [Changing content of the text entity](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Adding-texts#changing-content-of-the-text-entity)
