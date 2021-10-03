@@ -1,6 +1,7 @@
 - [Home](https://github.com/OguzhanUmutlu/JavaScript2D/wiki)
 - [Setup & Installation](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Setup-&-Installation)
   - [Injecting into HTML](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Setup-&-Installation#injecting-into-html)
+  - [Injecting into Node.JS](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Setup-&-Installation#injecting-into-nodejs)
 - [Creating scene](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Creating-scene)
   - [Creating canvas tag](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Creating-scene#creating-canvas-tag)
   - [Creating scene in pure.js](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Creating-scene#creating-scene-in-purejs)
