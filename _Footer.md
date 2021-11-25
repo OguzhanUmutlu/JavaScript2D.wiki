@@ -20,3 +20,4 @@
   - [Creating text](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Adding-texts#creating-text)
   - [Adding text as entity](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Adding-texts#adding-text-as-entity)
   - [Changing content of the text entity](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Adding-texts#changing-content-of-the-text-entity)
+- [Managing camera](https://github.com/OguzhanUmutlu/JavaScript2D/wiki/Managing-camera)
